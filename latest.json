@@ -1,9 +1,9 @@
 {
   "authentication_required_for_download": false,
   "package": "gs-devops",
-  "published_at": "2026-11-04T18:08:40Z",
-  "release_url": "https://github.com/gsdevops/gs-agentic-work-public/releases/tag/v0.22.0",
+  "published_at": "2026-11-05T16:00:30Z",
+  "release_url": "https://github.com/gsdevops/gs-agentic-work-public/releases/tag/v1.0.0",
   "schema_version": 1,
-  "sha256": "914fac7c66458cff1ac62380f24168e8c899abeb7ad0c10149fbed78104fb49a",
-  "version": "0.22.0"
+  "sha256": "7b047ce12696df5f47020e5733ae013405d1d172a319c0fc75f16dcb4df1fa10",
+  "version": "1.0.0"
 }
